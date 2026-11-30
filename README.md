@@ -10,11 +10,11 @@ docker compose up --build
 
 The services are:
 
-- Web UI: http://localhost:3000
-- Core API: http://localhost:4000
-- Inference gateway: http://localhost:8000
-- API docs: http://localhost:4000/docs
-- Gateway docs: http://localhost:8000/docs
+- Web UI
+- Core API
+- Inference gateway
+- API docs
+- Gateway docs
 
 ## Services
 
